@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Adicionando fundo ao site*/
+body {
+    background-image: url("fundot.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* MENU */
+.menunaveg {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.menunaveg a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+}
+
+.menunaveg a:hover {
+    color: #00ffcc;
+}
+
+/*Editando Container Principal*/
+.slidest {
+    width: 800px;
+    height: 600px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+
+fieldset {
+    width: 80%;
+    margin: 40px auto;
+    padding: 25px;
+    border: 2px solid #444;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+}
+
+fieldset h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+fieldset p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #222;
+}
+
+/*Ulitizando .slides para editar as imagens*/
+/*Coloando as 4 imagens uma do lado da outra*/
+.slides {
+    width: 400%;
+    height: 600px;
+    display: flex;
+}
+
+.slides input {
+    display: none;
+}
+
+.slide {
+    width: 25%;
+    transition: 1s;
+}
+
+.slide img {
+    width: 800px;
+    height: 600px;
+    object-fit: cover;
+}
+
+/*Editando Botões de navegação*/
+.manual-navegation {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.manual-btn {
+    border: 2px solid white;
+    padding: 6px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.manual-btn:hover {
+    background-color: white;
+}
+
+#button1:checked~.first {
+    margin-left: 0;
+}
+
+#button2:checked~.first {
+    margin-left: -25%;
+}
+
+#button3:checked~.first {
+    margin-left: -50%;
+}
+
+#button4:checked~.first {
+    margin-left: -75%;
+}
+
+/*Alinhando o vídeo Mata Atlantica*/
+.video-vivencia {
+    text-align: center;
+}
+
+.area-video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    margin-top: 60px;
+}
+
+.curiosidades {
+    width: 350px;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.curiosidades h2 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.curiosidades p {
+    color: #111;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.video-centro video {
+    border-radius: 12px;
+}
+
+/*Organizando Informações sobre o guia*/
+.guia {
+    width: 350px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.guia h2 {
+    color: #003b1f;
+    margin-bottom: 10px;
+}
+
+.guia h3 {
+    margin-bottom: 15px;
+}
+
+.guia ul {
+    list-style: none;
+    margin: 15px 0;
+}
+
+.guia li {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.guia p {
+    line-height: 1.5;
+}
+
+/* RESPONSIVIDADE - SOBRE.HTML */
+@media (max-width: 768px) {
+
+    /* Menu */
+    .menunaveg nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menunaveg a {
+        font-size: 18px;
+    }
+
+    /* Texto principal */
+    fieldset {
+        width: 95%;
+        padding: 15px;
+    }
+
+    fieldset h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    fieldset p,
+    fieldset h5 {
+        font-size: 16px;
+        text-align: justify;
+    }
+
+    /* Slider */
+    .slidest {
+        width: 100%;
+        height: auto;
+    }
+
+    .slides {
+        height: auto;
+    }
+
+    .slide img {
+        width: 100%;
+        height: auto;
+    }
+
+    .manual-navegation {
+        gap: 20px;
+    }
+
+    /* Área do vídeo */
+    .area-video {
+        flex-direction: column;
+        gap: 25px;
+        padding: 15px;
+    }
+
+    .video-centro video {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Curiosidades */
+    .curiosidades {
+        width: 100%;
+    }
+
+    /* Guia */
+    .guia {
+        width: 100%;
+    }
+
+    .guia li {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,104 @@
+// Mostrar/Ocultar senha
+const toggleSenha = document.getElementById("toggleSenha");
+const senha = document.getElementById("senha");
+
+toggleSenha.addEventListener("click", () => {
+    if (senha.type === "password") {
+        senha.type = "text";
+        toggleSenha.classList.replace("fa-eye-slash", "fa-eye");
+    } else {
+        senha.type = "password";
+        toggleSenha.classList.replace("fa-eye", "fa-eye-slash");
+    }
+});
+
+// Mostrar/Ocultar confirmação de senha
+const toggleConfirmSenha = document.getElementById("toggleConfirmSenha");
+const confirmSenha = document.getElementById("confirm_password");
+
+toggleConfirmSenha.addEventListener("click", () => {
+    if (confirmSenha.type === "password") {
+        confirmSenha.type = "text";
+        toggleConfirmSenha.classList.replace("fa-eye-slash", "fa-eye");
+    } else {
+        confirmSenha.type = "password";
+        toggleConfirmSenha.classList.replace("fa-eye", "fa-eye-slash");
+    }
+});
+
+// Validação do formulário
+const form = document.getElementById("form");
+
+form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const nome = document.getElementById("first_name").value.trim();
+    const sobrenome = document.getElementById("last_name").value.trim();
+    const dataTrilha = document.getElementById("birthdate").value;
+    const email = document.getElementById("email").value.trim();
+    const trilha = document.getElementById("trilha").value;
+    const senhaValor = document.getElementById("senha").value;
+    const confirmarSenha = document.getElementById("confirm_password").value;
+
+    // Nome
+    if (nome.length < 2) {
+        alert("Digite um nome válido.");
+        return;
+    }
+
+    // Sobrenome
+    if (sobrenome.length < 2) {
+        alert("Digite um sobrenome válido.");
+        return;
+    }
+
+    // Data da trilha
+    const hoje = new Date();
+    hoje.setHours(0, 0, 0, 0);
+
+    const dataSelecionada = new Date(dataTrilha);
+
+    if (dataSelecionada < hoje) {
+        alert("A data da trilha não pode ser anterior à data atual.");
+        return;
+    }
+
+    // E-mail
+    const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailValido.test(email)) {
+        alert("Digite um e-mail válido.");
+        return;
+    }
+
+    // Trilha
+    if (trilha === "") {
+        alert("Selecione uma trilha.");
+        return;
+    }
+
+    // Senha
+    if (senhaValor.length < 6) {
+        alert("A senha deve ter pelo menos 6 caracteres.");
+        return;
+    }
+
+    // Confirmar senha
+    if (senhaValor !== confirmarSenha) {
+        alert("As senhas não coincidem.");
+        return;
+    }
+
+    alert("✅ Trilha agendada com sucesso!");
+
+    form.reset();
+
+    senha.type = "password";
+    confirmSenha.type = "password";
+
+    toggleSenha.classList.remove("fa-eye");
+    toggleSenha.classList.add("fa-eye-slash");
+
+    toggleConfirmSenha.classList.remove("fa-eye");
+    toggleConfirmSenha.classList.add("fa-eye-slash");
+});

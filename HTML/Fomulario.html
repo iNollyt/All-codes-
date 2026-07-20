@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento de Trilha</title>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <link rel="stylesheet" href="styles4.css">
+</head>
+
+<body>
+    <!--Menu de navegação-->
+    <main class="menunaveg">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="sobre.html">Um pouco sobre nós</a>
+            <a href="Fomulario.html">Agende sua trilha</a>
+        </nav>
+    </main>
+
+
+    <main id="form_container">
+
+        <div id="form_header">
+            <h1 id="form_title">Agende sua Trilha</h1>
+
+            <button type="button" class="btn-default">
+                Informações
+            </button>
+        </div>
+
+        <form id="form">
+
+            <div id="input_container">
+
+                <div class="input-box">
+                    <label for="first_name" class="form-label">Nome</label>
+                    <input type="text" id="first_name" name="first_name" placeholder="Digite seu nome" required>
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+                <div class="input-box">
+                    <label for="last_name" class="form-label">Sobrenome</label>
+                    <input type="text" id="last_name" name="last_name" placeholder="Digite seu sobrenome" required>
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+                <div class="input-box">
+                    <label for="birthdate" class="form-label">Data da Trilha</label>
+                    <input type="date" id="birthdate" name="birthdate" required>
+                    <i class="fa-regular fa-calendar"></i>
+                </div>
+
+                <div class="input-box">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+
+                <div class="input-box">
+                    <label for="trilha" class="form-label">Escolha a Trilha</label>
+
+                    <select id="trilha" name="trilha" required>
+                        <option value="">Selecione uma trilha</option>
+                        <option value="Guaiuba">Cachoeira do Paraiso</option>
+                        <option value="Maranguape">Trilha da pedra branca</option>
+                        <option value="Pacatuba">Trilha do boaçu</option>
+
+                    </select>
+
+                    <i class="fa-solid fa-mountain"></i>
+                </div>
+
+                <div class="input-box">
+                    <label for="senha" class="form-label">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" minlength="6"
+                        required>
+                    <i class="fa-regular fa-eye-slash" id="toggleSenha"></i>
+                </div>
+
+                <div class="input-box">
+                    <label for="confirm_password" class="form-label">
+                        Confirmar Senha
+                    </label>
+                    <input type="password" id="confirm_password" name="confirm_password"
+                        placeholder="Confirme sua senha" minlength="6" required>
+                    <i class="fa-regular fa-eye-slash" id="toggleConfirmSenha"></i>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn-default">
+                Agendar Trilha
+            </button>
+
+        </form>
+
+    </main>
+
+    <div class="recomendacao">
+        <fieldset>
+            <h2>Recomendação de Guia: João Paulo</h2>
+
+            <h3>Meu nome é João Paulo e promovo experiências de conexão com a natureza na Fundação Mata Atlântica Ceará,
+                localizada na Serra de Maranguape.
+                <br>
+                <p>Durante a vivência, conduzo grupos por trilhas ecológicas, compartilhando um pouco da história,
+                    cultura
+                    e riquezas
+                    naturais de Maranguape.</p><br> Ao longo do percurso, visitamos piscinas naturais, cachoeiras e
+                diversos
+                pontos
+                de contemplação
+                que revelam a beleza única da nossa serra.
+
+                Para encerrar a experiência, realizo uma sessão de massoterapia voltada ao relaxamento e à recuperação
+                corporal após a caminhada, proporcionando um momento final de acolhimento e cuidado.
+            </h3>
+            <fieldset>
+    </div>
+    <section class="areajp">
+        <div class="video-vivencia3">
+            <video width="400" controls play>
+                <source src="../photos/video-vivencia2.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="infovivencia">
+            <h2>João Paulo Saunders</h2>
+            <h2>+55 85 9986-7892</h2>
+            <h2>Instagram: @fluentemassoterapia</h2>
+        </div>
+        <div class="video-vivencia4">
+            <video width="400" controls play>
+                <source src="../photos/video-vivencia3.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

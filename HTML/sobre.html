@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style3.css">
+    <title>Sobre nós</title>
+</head>
+
+<body>
+    <!-- Criando container em div para editar as fotos no css-->
+    <main class="menunaveg">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="sobre.html">Um pouco sobre nós</a>
+            <a href="Fomulario.html">Agende sua trilha </a>
+        </nav>
+    </main>
+    <br><br>
+    <fieldset>
+        <h1> Quem Somos nós ?</h1>
+        <h4>Trilheiros 085 é um coletivo de amigos apaixonados por trilhas contato com a natureza e adrenalina.<br>
+            Nosso trabalho é guiar as pessoas mostrando o melhor das trilhas e suas belezas naturais nas serras<br> por
+            volta de
+            fortaleza.
+            Também fazemos palestras em prol da concientização e preservação da natureza,massoterapia e campping
+        </h4>
+    </fieldset>
+    <br><br>
+    <!-- Criando container em div para editar as fotos no css-->
+    <div class="slidest">
+        <div class="slides">
+            <!-- Criando Botões-->
+            <input type="radio" name="rbutton" id="button1">
+            <input type="radio" name="rbutton" id="button2">
+            <input type="radio" name="rbutton" id="button3">
+            <input type="radio" name="rbutton" id="button4">
+
+            <!-- Adiconando imagens Junto de uma Div para poder editar cada imagem por vez-->
+            <div class="slide first">
+                <img src="foto1.jpg" alt="img1">
+            </div>
+            <div class="slide">
+                <img src="foto2.webp" alt="img2">
+            </div>
+            <div class="slide">
+                <img src="foto3.webp" alt="img3">
+            </div>
+            <div class="slide">
+                <img src="foto4.webp" alt="img4">
+            </div>
+
+            <!-- Criando a navegação de imagens automatica(Imagens passando sozinha)-->
+            <div class="navegation-auto">
+                <div class="auto-btn1"></div>
+                <div class="auto-btn2"></div>
+                <div class="auto-btn3"></div>
+                <div class="auto-btn4"></div>
+            </div>
+
+        </div>
+
+
+        <div class="manual-navegation">
+            <label for="button1" class="manual-btn"></label>
+            <label for="button2" class="manual-btn"></label>
+            <label for="button3" class="manual-btn"></label>
+            <label for="button4" class="manual-btn"></label>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <br><br><br>
+    <fieldset>
+
+        <h1>Cooperativismo com locais e compromisso com a natureza:</h1>
+        <h4>Apesar do grande potencial do ecoturismo em nossa região, ainda existe pouco incentivo e investimento por
+            parte
+            do governo.<br>
+            Muitas estradas de acesso às trilhas encontram-se em condições precárias, dificultando a chegada dos
+            visitantes
+            e o trabalho dos profissionais da área.<br>
+            <br>
+            Grande parte da manutenção e abertura das trilhas é feita pelos próprios moradores das serras,
+            principalmente
+            agricultores e produtores de banana, <br>
+            além dos trilheiros que, ao encontrarem caminhos fechados pela vegetação, muitas vezes utilizam facões para
+            manter as trilhas acessíveis e seguras para todos.
+            <br><br>
+            Dessa forma, todos saem ganhando: os moradores locais conseguem movimentar o comércio da região,
+            vendendo itens como <br> comida, água e equipamentos para os visitantes; os trilheiros têm uma experiência
+            melhor e
+            mais segura; e todos ainda aprendem a preservar o meio ambiente e a nossa Mãe Natureza.
+
+        </h4>
+    </fieldset>
+    <br><br>
+
+    <!--Criando a Seção de informações do guia recomendado-->
+    <section class="area-video">
+        <div class="curiosidades">
+            <h2>🌿 Mata Atlântica na Serra de Maranguape:</h2>
+            <p>A Serra de Maranguape é um dos importantes remanescentes de Mata Atlântica do Ceará. Sua altitude e clima
+                mais
+                úmido criam um ambiente único em meio ao semiárido, permitindo o desenvolvimento de uma vegetação
+                exuberante, com nascentes, cachoeiras
+                e grande diversidade de fauna e flora. A região integra uma Área de Proteção Ambiental (APA) e
+                desempenha
+                papel fundamental na
+                conservação da biodiversidade cearense.
+            </p>
+        </div>
+
+
+        <div class="video-vivencia">
+            <video width="400" controls play>
+                <source src="vivencia serra.mp4" type="video/mp4">
+            </video>
+        </div>
+
+
+        <div class="guia">
+            <h2>🥾 Guia Local Responsável</h2>
+
+            <h3>João Paulo</h3>
+
+            <p>Atividades oferecidas:</p>
+
+            <ul>
+                <li>🗻 Trilhas</li>
+                <li>🌿 Camping</li>
+                <li>💆 Massoterapia</li>
+            </ul>
+
+            <p>
+                <strong>Instagram:</strong><br>
+                @fluentemassoterapia
+            </p>
+        </div>
+    </section>
+
+</body>
+
+</html>
